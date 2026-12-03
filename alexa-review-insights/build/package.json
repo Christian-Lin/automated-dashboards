@@ -1,0 +1,13 @@
+{
+  "name": "alexa-review-insights-build",
+  "private": true,
+  "description": "Precompiles the Alexa dashboard: Tailwind CSS inlined, JSX compiled. Run from this folder: npm install && npm run build",
+  "scripts": {
+    "build": "node build.js ../src/index.src.html ../index.html"
+  },
+  "devDependencies": {
+    "@babel/core": "7.29.17",
+    "@babel/preset-react": "7.26.3",
+    "tailwindcss": "3.4.17"
+  }
+}

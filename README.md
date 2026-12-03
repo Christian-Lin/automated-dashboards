@@ -30,6 +30,12 @@ Each folder has its own README with features and data notes.
 
 Open any `index.html` in a browser. An internet connection is needed for the CDN libraries and web fonts.
 
+## Security
+
+- Every CDN script is pinned to an exact version and carries a Subresource Integrity (`integrity`) hash, so the browser refuses it if the file on the CDN ever changes.
+- The Alexa dashboard ships precompiled: its Tailwind CSS is inlined and its JSX is compiled ahead of time, so it no longer loads the Tailwind Play CDN or Babel in the browser. Only React comes from a CDN.
+- No dashboard sends data anywhere; everything is embedded in the page.
+
 ---
 
 By [Christian Lin](https://christian-lin.github.io/).
